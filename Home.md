@@ -80,6 +80,7 @@ Whilst the output item *must* be unique it's viable and recommended to use the m
 
 ## Adding a new crafting flavour
 Adding a new crafting flavour requires adding a new `Recipe`, `RecipeComponent` and a `CraftingManager`.
+*TODO: Write guide for adding a flavour*
 ### Adding a new Recipe
 ### Adding a new RecipeComponent
 ### Adding a new CraftingManager
